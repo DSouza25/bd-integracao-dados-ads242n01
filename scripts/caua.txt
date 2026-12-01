@@ -1,0 +1,4 @@
+P( cada proposição) = V ou F
+
+
+(P e Q) e P -> Q
